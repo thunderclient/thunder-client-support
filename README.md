@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/thunder-icon.png" width="120" height="120" />
+  <img src="images/thunder-icon.png" alt="Thunder Client" width="120" height="120" />
 </p>
 
 # Thunder Client
@@ -13,7 +13,7 @@ Thunder Client is a lightweight REST API client for [VS Code](https://marketplac
 - Featured on Product Hunt - [Product Hunt](https://www.producthunt.com/posts/thunder-client)
 - Featured in the "20 Fan Favorite Extensions" for [VS Code](https://www.youtube.com/watch?v=mI5My0cBTv4)
 - Website - [www.thunderclient.com](https://www.thunderclient.com)
-- Extension - [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client)
+- Extension - [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client) | [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/31431-thunder-client)
 - Documentation - [https://docs.thunderclient.com](https://docs.thunderclient.com/)
 
 #### Story behind Thunder Client
@@ -44,11 +44,11 @@ Thunder Client is a lightweight REST API client for [VS Code](https://marketplac
 
 ## How to Use
 
-- Install the extension, click the Thunder Client icon on the Action Bar.
-- From the sidebar click `New Request` button to test API
+- Install the extension, click the Thunder Client icon on the Activity Bar.
+- From the sidebar click the `New Request` button to test API
 - Video: [youtube.com/watch?v=NKZ0ahNbmak](https://youtu.be/NKZ0ahNbmak?t=3)
 
-<img width="850" alt="Thunder Client" src="https://raw.githubusercontent.com/thunderclient/thunder-client-support/refs/heads/main/images/thunder-client-v2.png">
+<img width="850" alt="Thunder Client" src="images/thunder-client-v2.png">
 
 <a name="features"></a>
 
@@ -61,6 +61,6 @@ Thunder Client is a lightweight REST API client for [VS Code](https://marketplac
 - **Git Sync:** Save requests data in your Git repository for team collaboration.
 - **Advanced CLI:** Run requests, collections and cURL commands from the terminal.
 
-## Documentation (NEW)
+## Documentation
 
-- We're excited to launch our new documentation site - https://docs.thunderclient.com
+- Full guides and reference: https://docs.thunderclient.com
